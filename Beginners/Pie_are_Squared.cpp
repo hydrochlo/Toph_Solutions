@@ -1,0 +1,40 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+using ll = long long;
+using vi = vector<int>;
+using vvi = vector<vi>;
+using vs = vector<string>;
+using vpii = vector<pair<int, int>>;
+using vpll = vector<pair<ll, ll>>;
+using vl = vector<ll>;
+
+#define pi 3.141592653589793
+#define pb push_back
+#define all(x) (x).begin(), (x).end()
+#define allr(a) a.rbegin(), a.rend()
+#define sz(x) (int)(x).size()
+#define nl '\n'
+#define yes cout << "YES" << nl
+#define no cout << "NO" << nl
+
+
+void solve() {
+    
+    int n;
+    cin >> n;
+    
+    // Main logic goes here
+    double res = pi * n * n;
+    cout << fixed << setprecision(12) << res << nl;
+}
+
+int main() {
+    
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    
+    solve();
+
+    return 0;
+}
