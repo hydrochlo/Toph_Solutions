@@ -1,0 +1,1 @@
+{"name":"Local: Little_Subarray_Sum","url":"c:\\Users\\Shahadad\\Desktop\\WorkSpace\\TopH\\Beginners\\Little_Subarray_Sum.cpp","tests":[{"id":1796456476756,"input":"5 1 4\n13 7 20 1 8 ","output":"36"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Shahadad\\Desktop\\WorkSpace\\TopH\\Beginners\\Little_Subarray_Sum.cpp","group":"local","local":true}
